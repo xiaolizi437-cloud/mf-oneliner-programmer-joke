@@ -1,0 +1,1 @@
+Our deploy pipeline has three stages: hope, prayer, and git revert.
